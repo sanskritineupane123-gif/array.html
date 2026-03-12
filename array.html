@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Array Map and Sort</title>
+</head>
+<body>
+
+<h2>Array Mapping and Sorting</h2>
+
+<p id="original"></p>
+<p id="mapped"></p>
+<p id="ascending"></p>
+<p id="descending"></p>
+
+<script>
+// Step 1: Create an array
+let numbers = [5, 2, 9, 1, 7];
+
+// Step 2: Map the array (multiply each element by 3)
+let mappedArray = numbers.map(num => num * 3);
+
+// Step 3: Sort ascending
+let ascending = [...mappedArray].sort((a, b) => a - b);
+
+// Step 4: Sort descending
+let descending = [...mappedArray].sort((a, b) => b - a);
+
+// Display results
+document.getElementById("original").innerHTML = "Original Array: " + numbers;
+document.getElementById("mapped").innerHTML = "Mapped Array (×3): " + mappedArray;
+document.getElementById("ascending").innerHTML = "Ascending Order: " + ascending;
+document.getElementById("descending").innerHTML = "Descending Order: " + descending;
+</script>
+
+</body>
+</html>
